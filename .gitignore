@@ -1,0 +1,22 @@
+# Nmap Manager runtime data (should never be committed)
+reports/
+nmap-manager/reports/
+*.nmap
+*.gnmap
+*.xml
+*.oA.*
+
+# Local config / history (user-specific)
+.config/nmap-manager/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Shell / test artifacts
+*.log
